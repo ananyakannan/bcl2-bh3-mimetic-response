@@ -1,0 +1,21 @@
+# Data: never commit downloaded datasets (size + licensing). Scripts must re-download them.
+data/raw/*
+data/processed/*
+!data/**/.gitkeep
+*.sqlite
+*.db
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# OS / editors
+.DS_Store
+.vscode/

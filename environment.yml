@@ -1,0 +1,14 @@
+# Minimal starting environment. Add packages as the project actually needs them,
+# and record why in your commit message.
+name: bcl2-bh3
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pandas
+  - numpy
+  - scipy
+  - statsmodels
+  - matplotlib
+  - seaborn
+  - jupyterlab
