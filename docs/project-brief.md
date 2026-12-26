@@ -30,3 +30,5 @@ If you correlate BCL2 expression with venetoclax response across *all* cell line
 correlation look stronger than the true biological relationship? How could you check?
 (2–4 sentences)
 
+Lineage is a confounder: blood-cancer cell lines have both high BCL2 and high venetoclax sensitivity, so when all lines are plotted together they form a separate cluster that makes the correlation look stronger than the true within-tissue relationship. To check, I would measure the correlation within each lineage separately, or adjust for lineage in a statistical model. Even then, other hidden factors could remain, so correlation alone cannot show that BCL2 causes sensitivity. 
+
